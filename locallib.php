@@ -203,6 +203,7 @@ function tool_passwordvalidator_dictionary_checker($password) {
  * Any additional checks can be added into the $badstrings array.
  *
  * @param string $password The password to be validated.
+ * @param stdClass $user The user whose personal information is checked.
  * @return string Returns a string of any errors presented by the check, or an empty string for success.
  *
  */
