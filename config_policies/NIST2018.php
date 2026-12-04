@@ -25,10 +25,8 @@
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-// Coding standards ignored due to no config inclusion or moodle internal check
-// @codingStandardsIgnoreStart
+// phpcs:ignore moodle.Files.MoodleInternal.MoodleInternalGlobalState -- This template is included from config.php before setup.
 $CFG->forced_plugin_settings['tool_passwordvalidator']['chosen_template'] = basename(__FILE__, '.php');
-// @codingStandardsIgnoreEnd
 $CFG->forced_plugin_settings['tool_passwordvalidator']['enable_plugin'] = 1;
 $CFG->forced_plugin_settings['tool_passwordvalidator']['complex_length_input'] = 8;
 $CFG->forced_plugin_settings['tool_passwordvalidator']['dictionary_check'] = 0;
