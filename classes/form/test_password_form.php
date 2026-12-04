@@ -22,7 +22,6 @@
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-
 namespace tool_passwordvalidator\form;
 
 defined('MOODLE_INTERNAL') || die();
@@ -51,6 +50,10 @@ class test_password_form extends \moodleform {
 
     /**
      * Validation for the form.
+     *
+     * @param array $data Submitted form data.
+     * @param array $files Uploaded files.
+     * @return array Validation errors keyed by form field.
      */
     public function validation($data, $files) {
         global $DB, $USER;
